@@ -1,4 +1,4 @@
-Programming for Robotics 2018-2019!!!!!!!!!!!!!!!!!!!
+Programming for Robotics 2018-2019!!!!!!!!!!!!!!
 
 We will be starting with the basics for Java programming. 
 
