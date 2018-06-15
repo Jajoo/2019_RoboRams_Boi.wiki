@@ -2,6 +2,7 @@ Programming for Robotics 2018-2019!!!!!!!!!!!!!!
 
 We will be starting with the basics for Java programming. 
 
+* Object-Oriented Programming
 * Variables
 * Data Types
 * Print Statements
@@ -12,4 +13,3 @@ We will be starting with the basics for Java programming.
 * Functions
 * Arrays 
 * Lists
-* Object-Oriented Programming
