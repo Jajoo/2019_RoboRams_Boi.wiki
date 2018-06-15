@@ -6,10 +6,10 @@ We will be starting with the basics for Java programming.
 * Variables
 * Data Types
 * Print Statements
-* tryCatch
+* Functions
 * Conditionals 
+* tryCatch 
 * For Loops
 * While Loops
-* Functions
 * Arrays 
 * Lists
